@@ -28,10 +28,7 @@ This project extends an RL-based Rectilinear Steiner Tree (RST) framework to joi
 - tqdm
 - TensorBoard
 
-Install common dependencies:
-```bash
-pip install torch numpy tqdm tensorboard
-```
+
 
 ## Quick start
 
@@ -57,9 +54,6 @@ tensorboard --logdir=logs
 - Saved checkpoints: saved_model/sinModel/<degree>.pt and saved_model/sinModel/<degree>b.pt
 - Random seeds are set in train.py via the `--seed` argument for reproducibility.
 
-## Reproducibility tips
-- Use the same `--degree` and `--seed` across runs.
-- If using CUDA, ensure device availability; train.py currently selects `cuda:0` by default.
 
 ## Acknowledgments
 The implementation builds on the REST RSMT work:
